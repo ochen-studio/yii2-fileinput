@@ -1,0 +1,23 @@
+{
+    "name": "ochen-studio/yii2-fileinput",
+    "description": "Based on Krajee (kartik-v) advanced fileinput widget with no-ajax files removal posibility",
+    "license": "BSD-3-Clause",
+    "type": "library",
+    "require": {
+        "php": ">=5.6.0",
+        "yiisoft/yii2": "~2.0.16",
+        "kartik-v/yii2-widget-fileinput": "~1.0.0",
+        "ochen-studio/yii2-filestorage": "^1.1 || ^2.0"
+    },
+    "authors": [
+        {
+            "name": "Ochen Studio",
+            "email": "hello@ochen.team"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "ochen\\fileinput\\": "src/"
+        }
+    }
+}
